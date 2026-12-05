@@ -51,8 +51,8 @@ Total deals tracked: **12**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-24 | Direct Funded Trader: Turbo Challenge at $0 Upfront | $0 Entry | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/) |
-| 2026-11-19 | Direct Funded Trader: 50% Off All Accounts | 50% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-all-accounts-november/) |
-| 2026-11-05 | Direct Funded Trader: 100K 2-Step Evaluation for Only $99 | $99 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-100k-2-step-evaluation-99/) |
+| 2026-11-19 | Direct Funded Trader: 50% Off All Accounts | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-all-accounts-november/) |
+| 2026-11-05 | Direct Funded Trader: 100K 2-Step Evaluation for Only $99 | $99 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-100k-2-step-evaluation-99/) |
 | 2026-10-26 | Direct Funded Trader: 50% off Fast Funding and Evaluation, 40% off Instant | 40% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) |
 | 2026-10-05 | Direct Funded Trader: 50% Off 15K to 200K Evaluation Accounts | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-evaluations/) |
 | 2026-09-26 | Direct Funded Trader: Half-Price Entry Fees for All Challenges | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-all-accounts-2/) |
