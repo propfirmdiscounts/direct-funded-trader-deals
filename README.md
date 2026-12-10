@@ -20,7 +20,7 @@ As of December 2026, the verified Direct Funded Trader discount code is PFD — 
 ## Latest Direct Funded Trader deal: Turbo Challenge at $0 Upfront
 
 - Published: 2026-11-24
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: $0 Entry
 - Scope: Turbo Challenge, All Sizes
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -38,7 +38,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Direct Funded Trader deal?**
 
-**Turbo Challenge at $0 Upfront** — published 2026-11-24. Offer ends: Limited time. The offer is $0 Entry.
+**Turbo Challenge at $0 Upfront** — published 2026-11-24. Offer ends: Ended. The offer is $0 Entry.
 
 ---
 
@@ -50,7 +50,7 @@ Total deals tracked: **12**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-24 | Direct Funded Trader: Turbo Challenge at $0 Upfront | $0 Entry | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/) |
+| 2026-11-24 | Direct Funded Trader: Turbo Challenge at $0 Upfront | $0 Entry | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/) |
 | 2026-11-19 | Direct Funded Trader: 50% Off All Accounts | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-all-accounts-november/) |
 | 2026-11-05 | Direct Funded Trader: 100K 2-Step Evaluation for Only $99 | $99 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-100k-2-step-evaluation-99/) |
 | 2026-10-26 | Direct Funded Trader: 50% off Fast Funding and Evaluation, 40% off Instant | 40% off | Ended | Halloween | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-halloween-50-off-evaluations-40-instant/) |
