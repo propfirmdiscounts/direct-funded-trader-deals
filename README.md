@@ -2,7 +2,7 @@
 
 As of December 2026, the verified Direct Funded Trader discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Turbo Challenge at $0 Upfront".
 
-> Direct Funded Trader is the fastest-evolving proprietary trading firm with an extensive vision that comprises groundbreaking technology and modern solutions for clients worldwide.
+> Direct Funded Trader's Forex/CFD range is organised here through company information, contact details and trader reviews, with official regular fees listed by account type and size. The standard Evaluation sits beside Turbo, Fast Funding Standard and Instant Funding accounts covering forex, indices and commodities, and each route sets out profit target, drawdown, consistency, profit split and payout rules so traders can compare structure before entering. Current deals and discount codes are listed on the separate Direct Funded Trader deals page.
 >
 > — Direct Funded Trader, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/directfundedtrader.com)
 
