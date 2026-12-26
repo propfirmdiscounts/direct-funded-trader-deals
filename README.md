@@ -1,6 +1,6 @@
 # Direct Funded Trader Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Direct Funded Trader discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Turbo Challenge at $0 Upfront".
+As of December 2026, the verified Direct Funded Trader discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "$100K Account for $99 This Christmas Drop".
 
 > Direct Funded Trader is the fastest-evolving proprietary trading firm with an extensive vision that comprises groundbreaking technology and modern solutions for clients worldwide.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified Direct Funded Trader discount code is PFD — 
 - Code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-11-24
+- Last deal published: 2026-12-26
 - Trustpilot: [2.6/5 (234 reviews)](https://www.trustpilot.com/review/directfundedtrader.com)
 - GitHub repository: [Direct Funded Trader Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/direct-funded-trader-deals)
 - Activate: [Activate Direct Funded Trader Discount Code](https://propfirmdiscount.com/go/directfundedtrader)
@@ -17,14 +17,15 @@ As of December 2026, the verified Direct Funded Trader discount code is PFD — 
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Direct Funded Trader API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Direct Funded Trader deal: Turbo Challenge at $0 Upfront
+## Latest Direct Funded Trader deal: $100K Account for $99 This Christmas Drop
 
-- Published: 2026-11-24
-- Offer ends: Ended
-- Offer: $0 Entry
-- Scope: Turbo Challenge, All Sizes
+- Published: 2026-12-26
+- Offer ends: Limited time
+- Offer: Only $99
+- Event: Christmas
+- Scope: $100K Account, Christmas Drop 7
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Direct Funded Trader Deal Page](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/)
+- Deal page: [Direct Funded Trader Deal Page](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/)
 
 ## Direct Funded Trader Discount Code & Deals History FAQ
 
@@ -38,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Direct Funded Trader deal?**
 
-**Turbo Challenge at $0 Upfront** — published 2026-11-24. Offer ends: Ended. The offer is $0 Entry.
+**$100K Account for $99 This Christmas Drop** — published 2026-12-26. Offer ends: Limited time. The offer is Only $99.
 
 ---
 
 ## Direct Funded Trader Deals History
 
-Total deals tracked: **12**
+Total deals tracked: **13**
 
-### 2026 (7 deals)
+### 2026 (8 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-26 | Direct Funded Trader: $100K Account for $99 This Christmas Drop | Only $99 | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/) |
 | 2026-11-24 | Direct Funded Trader: Turbo Challenge at $0 Upfront | $0 Entry | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-turbo-challenge-free-entry/) |
 | 2026-11-19 | Direct Funded Trader: 50% Off All Accounts | 50% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-50-off-all-accounts-november/) |
 | 2026-11-05 | Direct Funded Trader: 100K 2-Step Evaluation for Only $99 | $99 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-100k-2-step-evaluation-99/) |

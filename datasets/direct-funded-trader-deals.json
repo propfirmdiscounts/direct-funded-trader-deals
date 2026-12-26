@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14247,
+    "title": "$100K Account for $99 This Christmas Drop",
+    "offer_type": "deal",
+    "discount_value": "Only $99",
+    "scope": [
+      "$100K Account, Christmas Drop 7"
+    ],
+    "date_published": "2026-12-26",
+    "date_exp": "Limited time",
+    "event": "Christmas",
+    "last_verified": "2026-12-26",
+    "post_url": "https://propfirmdiscount.com/deals/direct-funded-trader/direct-funded-trader-christmas-100k-account-99/",
+    "prop_firm": "Direct Funded Trader",
+    "prop_firm_slug": "direct-funded-trader",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/directfundedtrader",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/direct-funded-trader/"
+  },
+  {
     "deal_id": 13467,
     "title": "Turbo Challenge at $0 Upfront",
     "offer_type": "coupon",
