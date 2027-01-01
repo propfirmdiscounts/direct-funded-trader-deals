@@ -1,6 +1,6 @@
 # Direct Funded Trader Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Direct Funded Trader discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "$100K Account for $99 This Christmas Drop".
+As of January 2027, the verified Direct Funded Trader discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "$100K Account for $99 This Christmas Drop".
 
 > Direct Funded Trader is the fastest-evolving proprietary trading firm with an extensive vision that comprises groundbreaking technology and modern solutions for clients worldwide.
 >
